@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "paint-by-numbers"
+version = "0.1.0"
+description = "Generate custom paint-by-numbers templates from images"
+authors = ["Peter"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+numpy = "^1.24.0"
+Pillow = "^10.0.0"
+scikit-learn = "^1.3.0"
+scipy = "^1.11.0"
+scikit-image = "^0.21.0"
+
+[tool.poetry.scripts]
+paint-by-numbers = "paint_by_numbers:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
