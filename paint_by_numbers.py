@@ -615,7 +615,7 @@ def main():
                        help='Number of superpixels for edge-preserving segmentation (default: 1000)')
     parser.add_argument('--no-superpixels', action='store_true',
                        help='Disable superpixel segmentation (use direct k-means)')
-    parser.add_argument('--detail-colors', type=int, default=12,
+    parser.add_argument('--detail-colors', type=int, default=25,
                        help='Number of colors to preserve for details like eyes, accessories (default: 12)')
     parser.add_argument('--brown-colors', type=int, default=4,
                        help='Maximum number of brown/tan shades for fur (default: 4)')
